@@ -1,4 +1,4 @@
-* [BigC](https://github.com/LogOg/WMS/wiki)
+* [WMS](https://github.com/LogOg/WMS/wiki)
     - [Overview](https://github.com/LogOg/WMS/wiki#overview)
 * Sections
     - [WMS Data Structure](https://github.com/LogOg/WMS/wiki/Data-structure#data-structure)
