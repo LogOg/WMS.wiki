@@ -2,7 +2,7 @@
     - [Overview](https://github.com/LogOg/WMS/wiki#overview)
 * Sections
     - [WMS Data Structure](https://github.com/LogOg/WMS/wiki/WMS-Data-Structure#data-structure)
-    - [Item Master Data Transfer](https://github.com/LogOg/WMS/wiki/Item_Master-Data#item-master-data)
+    - [Item Master Data Transfer](https://github.com/LogOg/WMS/wiki/Item_Master-Data-Transfer#item-master-data)
     - [Inbound](https://github.com/LogOg/WMS/wiki/Inbound#inbound)
     - [Outbound](https://github.com/LogOg/WMS/wiki/Outbound#outbound)
     - [Adjustments](https://github.com/LogOg/WMS/wiki/Adjustments#adjustments)
