@@ -1,0 +1,18 @@
+* [BigC](https://github.com/biggercommerce/wms/wiki)
+    - [Overview](https://github.com/biggercommerce/wms/wiki#overview)
+* Sections
+    - [WMS Data Structure](https://github.com/biggercommerce/wms/wiki/Data-structure#data-structure)
+    - [Item Master Data Transfer](https://github.com/biggercommerce/wms/wiki/Item_Master-Data#item-master-data)
+    - [Inbound](https://github.com/biggercommerce/wms/wiki/Inbound#inbound)
+    - [Outbound](https://github.com/biggercommerce/wms/wiki/Outbound#outbound)
+    - [Adjustments](https://github.com/biggercommerce/wms/wiki/Adjustments#adjustments)
+    - [WH Locations](https://github.com/biggercommerce/wms/wiki/WH-Locations#wh-locations)
+* [Glossary](https://github.com/biggercommerce/wms/wiki/Glossary#glossary)
+* [Locations](https://github.com/biggercommerce/wms/wiki/Locations)
+    - [Location Type](https://github.com/biggercommerce/wms/wiki/Location-Types)
+        - [Location Attributes](https://github.com/biggercommerce/wms/wiki/Location-Attributes)
+        - [Item Attributes](https://github.com/biggercommerce/wms/wiki/Item-Attributes)
+        - [Pack Size](https://github.com/biggercommerce/wms/wiki/Pack-Sizes)
+    - [Location](https://github.com/biggercommerce/wms/wiki/Location)
+* [Global Configurations](https://github.com/biggercommerce/wms/wiki/Global-Configurations)
+* [Receiving](http
