@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # BigC WMS 
 Welcome to the wms wiki!
 
