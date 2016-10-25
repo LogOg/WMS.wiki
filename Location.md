@@ -22,9 +22,9 @@ Contrasting this with item attributes it is less focused on the physical charact
 
 Pack sizes determine where items of different dimensions can be put in the warehouse. It makes sense to allow huge pack sizes in different places to smaller pack sizes.
 
-    locations
-    ----------------
-    * location_id
+## locations
+----------------
+* location_id
 *     location_type_id
 *     barcode - location barcode which is scanned to scan items into or out of location
 *     mezzanine_level - for multi floor storage which floor
