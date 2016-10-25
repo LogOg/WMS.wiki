@@ -15,4 +15,4 @@
         - [Pack Size](https://github.com/LogOg/WMS/wiki/Pack-Sizes)
     - [Location](https://github.com/LogOg/WMS/wiki/Location)
 * [Global Configurations](https://github.com/LogOg/WMS/wiki/Global-Configurations)
-* [Receiving](http
+* [Receiving](https://github.com/LogOg/WMS/wiki/Receiving)
